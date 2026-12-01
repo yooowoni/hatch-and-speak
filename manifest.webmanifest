@@ -1,0 +1,15 @@
+{
+  "name": "Hatch & Speak",
+  "short_name": "Hatch&Speak",
+  "description": "3D 친구와 함께하는 영어 발음 학습 앱",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F3F0FC",
+  "theme_color": "#7360D6",
+  "lang": "ko",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
